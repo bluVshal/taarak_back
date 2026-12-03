@@ -1,0 +1,10 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["fra1"],
+  "rewrites": [{ "source": "/(.*)", "destination": "/api" }],
+  "functions": { "api/index.js": { "includeFiles": "db/**" } },
+  "crons": [
+    { "path": "/api/cron/reset", "schedule": "0 20 * * *" },
+    { "path": "/api/cron/announcements", "schedule": "0 4 * * *" }
+  ]
+}

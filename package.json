@@ -1,0 +1,24 @@
+{
+  "name": "taarak-api",
+  "private": true,
+  "version": "0.1.0",
+  "description": "API for Taarak Ramdas Limited's loyalty app: members, cards, till transactions, shops, offers and festival notifications. A fictional shop.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --watch --env-file=.env src/server.js",
+    "start": "node src/server.js",
+    "db:reset": "node --env-file=.env scripts/reset-db.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.5",
+    "helmet": "^8.3.0",
+    "jsonwebtoken": "^9.0.3",
+    "pg": "^8.23.1"
+  }
+}
