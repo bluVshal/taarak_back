@@ -24,6 +24,8 @@ This is the server for a shop loyalty card. It keeps the members, their points a
 3. The API works out the points and saves the sale.
 4. The app shows the new points.
 
+**[Read the full guide](docs/HOW-IT-WORKS.md)**, with a diagram and a real example.
+
 ## Problems it solves
 
 ### Points are never added twice
